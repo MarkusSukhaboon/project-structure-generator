@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Structure Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📁 Project Structure Generator</h1>
+        
+        <div class="format-selector">
+            <h3>Input Format:</h3>
+            <label><input type="radio" name="format" value="indent" checked> Indentation</label>
+            <label><input type="radio" name="format" value="ascii"> ASCII Tree</label>
+            <label><input type="radio" name="format" value="unicode"> Unicode Tree</label>
+        </div>
+
+        <textarea id="structureInput" class="example-text"></textarea>
+        
+        <div class="options">
+            <label><input type="checkbox" id="ignoreTopLevel"> Ignore top-level folder</label>
+        </div>
+        
+        <div class="buttons">
+            <button onclick="generateZip()">📦 Download ZIP</button>
+            <button onclick="downloadScript('bash')">🐧 Bash Script</button>
+            <button onclick="downloadScript('powershell')">🪟 PowerShell Script</button>
+        </div>
+    </div>
+
+    <script src="libs/jszip.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
